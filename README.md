@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./warrior.gif" width="100%" />
+  <img src="./ksatria.gif" width="100%" />
 </p>
 
 <p align="center">
