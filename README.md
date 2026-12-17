@@ -24,7 +24,7 @@
       </ul>
     </td>
     <td width="45%">
-      <img src="./banner.gif" width="100%" />
+     <img src="./ksatria.gif" width="100%" />
     </td>
   </tr>
 </table>
