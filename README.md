@@ -7,50 +7,53 @@
 </p>
 
 ### 🚀 About Me
-- 🎓 Informatics Engineering Student
-- 🌐 Currently focusing on **CCNA 200-301 & Cisco Packet Tracer Labs**
-- 💻 Passionate about Computer Networking, Linux Systems, and Web Development
-- 🔧 Building my labs in `cisco-labs` repository
-- 🌱 Currently learning: **Linux Administration, CSS, and Advanced Networking**
+
+```yaml
+name       : M. Iyad Diya'ulhaq
+role       : Informatics Engineering Student
+focus      : CCNA 200-301 & Cisco Packet Tracer Labs
+interests  : [Computer Networking, Linux, Web Development]
+learning   : [Linux Administration, CSS, Advanced Networking]
+```
+
+
+<h3 align="center">🛠️ Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,python,html,css,php,mysql,git,github&perline=9" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=claude&logoColor=white" />
+</p>
+
+<h3 align="center">🔗 Connect with me</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=C0C0C0&center=true&vCenter=true&width=500&lines=Let's+connect!;Open+to+collaboration" />
+</p>
+
+<p align="center">
+  <a href="https://instagram.com/iyad_diyaulhaq">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://wa.me/6285659524830">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="mailto:iyadgantengg120@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-### 🛠️ Tech Stack
 
-**Networking & Systems:**
-![Cisco](https://img.shields.io/badge/Cisco-049fd9?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+<h3 align="center">📁 Featured Project</h3>
 
-**Development:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white)
-
-**Tools:**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=claude&logoColor=white)
----
-
-### 🔗 Connect with me:
-
-<a href="https://instagram.com/iyad_diyaulhaq" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://wa.me/6285659524830" target="_blank">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-
-<a href="mailto:iyadganteng120@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
----
-
-### 📁 Featured Project - My Cisco Labs
-All my Cisco Packet Tracer labs are documented here:
+<p align="center">
+  <a href="https://github.com/iyadgantengg120-oss/cisco-labs">
+    <img src="https://img.shields.io/badge/My_Cisco_Labs-Lihat_Project-C0C0C0?style=for-the-badge&logo=cisco&logoColor=black" />
+  </a>
+</p>
