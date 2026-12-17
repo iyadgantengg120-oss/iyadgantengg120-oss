@@ -1,4 +1,11 @@
 <p align="center">
+  <img src="./banner.gif" width="100%" />
+</p>
+
+
+
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,100:bd93f9&height=150&section=header" width="100%" />
 </p>
 
