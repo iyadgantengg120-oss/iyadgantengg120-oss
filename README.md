@@ -1,26 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" width="100%" />
-</p>
-
-
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,100:bd93f9&height=150&section=header" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=4000&pause=1000&color=BD93F9&center=true&vCenter=true&width=800&height=70&lines=Muhammad+Iyad+Diya+Ulhaq" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F8F8F2&center=true&vCenter=true&width=600&lines=Heyyy+I'm+Iyad+%F0%9F%91%8B;Freelance+Web+Developer;Learning+JavaScript;Building+POS+Systems+for+UMKM" />
-</p>
-
-## 👨‍💻 About Me
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:bd93f9&height=280&section=header&text=Muhammad%20Iyad%20Diya%20Ulhaq&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Freelance%20Web%20Developer%20%7C%20POS%20System%20Enthusiast&descSize=18&descAlignY=55" width="100%" />
+  <img src="./warrior.gif" width="100%" />
 </p>
 
 <p align="center">
@@ -31,6 +10,24 @@
   <img src="https://img.shields.io/badge/Location-Tangerang-bd93f9?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Open_to_Work-50fa7b?style=for-the-badge" />
 </p>
+
+## 👨‍💻 About Me
+
+<table>
+  <tr>
+    <td width="55%">
+      <ul>
+        <li>💼 <b>Freelance Web Developer</b></li>
+        <li>🌱 Learning <b>JavaScript</b> and Web Development</li>
+        <li>🛒 Building <b>POS systems</b> for UMKM</li>
+        <li>🎓 Informatics Engineering Student</li>
+      </ul>
+    </td>
+    <td width="45%">
+      <img src="./banner.gif" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Projects
 
