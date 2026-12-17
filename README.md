@@ -1,8 +1,10 @@
-# Hi, I'm M. Iyad Diya'ulhaq 👋
+<p align="center">
+  <img src="./banner.gif" width="100%" />
+</p>
 
-### Informatics Engineering Student | Networking Enthusiast | Preparing for CCNA 200-301
-
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C0C0C0&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+M.+Iyad+Diya'ulhaq;Informatics+Engineering+Student;Networking+Enthusiast;Preparing+for+CCNA+200-301" />
+</p>
 
 ### 🚀 About Me
 - 🎓 Informatics Engineering Student
