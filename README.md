@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" width="100%" />
+  <img src="./profile-banner(2).svg" width="100%" />
 </p>
 
 <p align="center">
