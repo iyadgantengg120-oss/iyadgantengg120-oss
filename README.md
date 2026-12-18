@@ -20,12 +20,13 @@
 ## 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,php,python,java,mysql,firebase,vscode,git,github,linux&perline=13" />
+  <img src="./tools-card.svg" width="100%" />
 </p>
 
 ## 🐍 Contribution Snake
 
 <p align="center">
+  <img src="./snake-bar.svg" width="100%" /><br/>
   <img src="./profile/snake.svg" width="100%" />
 </p>
 
