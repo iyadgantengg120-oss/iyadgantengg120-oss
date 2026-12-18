@@ -13,21 +13,9 @@
 
 ## 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="55%">
-      <ul>
-        <li>💼 <b>Freelance Web Developer</b></li>
-        <li>🌱 Learning <b>JavaScript</b> and Web Development</li>
-        <li>🛒 Building <b>POS systems</b> for UMKM</li>
-        <li>🎓 Informatics Engineering Student</li>
-      </ul>
-    </td>
-    <td width="45%">
-      <img src="./network.gif" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./about-card.svg" width="100%" />
+</p>
 
 ## 🛠️ Languages and Tools
 
